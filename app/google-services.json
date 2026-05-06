@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73311086746",
+    "project_id": "forex-learning-454f7",
+    "storage_bucket": "forex-learning-454f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73311086746:android:efc8a8ce8278a57b1cd723",
+        "android_client_info": {
+          "package_name": "com.maryann.myproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZyH8lGGamOKD1xrq7taSRr9ZEky0NSm8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
